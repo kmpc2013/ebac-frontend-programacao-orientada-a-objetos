@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- 
+Que tal praticar?
+
+Criar uma aplicação interativa que simule um parquímetro utilizando Programação Orientada 
+a Objetos (POO) em JavaScript. O usuário informará um valor, e a aplicação calculará o 
+tempo de permanência e o troco (se houver).
+
+Requisitos:
+
+Estrutura do Projeto:
+
+Criar um projeto com os seguintes arquivos:
+
+index.html (Interface da aplicação) 
+
+scripts.js (Código JavaScript com a lógica POO) 
+
+styles.css (Estilos básicos, opcional)
+
+Funcionalidades da Aplicação:
+
+Receber um valor inserido pelo usuário para calcular o tempo no estacionamento. 
+
+Definir tempos baseados no valor inserido:
+
+
+
+Calcular e exibir o tempo correspondente e o troco (se houver). 
+
+Exibir uma mensagem de "Valor insuficiente" caso o valor seja menor que R$1,00.
+
+
+Entrega
+
+Crie um repositório público no GitHub com os arquivos HTML, CSS (se aplicável) e JavaScript.
+
+Compartilhe o link do repositório.
+ -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <section class="card">
+            <header>
+                <h1>Parquímetro</h1>
+            </header>
+        </section>
+        <section class="cards">
+            <div>
+                <p>30 minutos</p>
+                <p>R$ 1,00</p>
+            </div>
+            <div>
+                <p>60 minutos</p>
+                <p>R$ 1,75</p>
+            </div>
+            <div>
+                <p>120 minutos</p>
+                <p>R$ 3,00</p>
+            </div>
+        </section>
+        <section class="input">
+            <div>
+                <label for="valor">Valor</label>
+                <input type="number" id="valor" placeholder="Ex. 30" step="0.1" min="0">
+            </div>
+        </section>
+        <section class="action">
+            <div>
+                <button id="btnComprar">Comprar</button>
+            </div>
+        </section>
+        <section class="results">
+            <div>
+                <p id="result"></p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
